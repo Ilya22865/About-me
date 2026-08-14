@@ -5,8 +5,8 @@
 ### Junior .NET / Full-Stack Developer
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ilya22865-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ilya22865)
-[![Email](https://img.shields.io/badge/Email-your-email@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-@yourusername-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yourusername)
+[![Email](https://img.shields.io/badge/Email-your-email@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hribanov555@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@yourusername-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ilshsq)
 
 </div>
 
