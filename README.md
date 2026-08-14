@@ -29,7 +29,7 @@ I am passionate about building reliable backend and desktop solutions on the .NE
 | Languages | C#, TypeScript, JavaScript, SQL, HTML, CSS |
 | Backend | ASP.NET Core Web API, REST API, Clean Architecture |
 | Desktop | Avalonia UI, MVVM (CommunityToolkit.Mvvm, ReactiveUI) |
-| Databases | MySQL, SQLite, Entity Framework Core |
+| Databases | MySQL, SQLite, PostgreSQL, Entity Framework Core |
 | Tools | Git, Docker, Swagger/OpenAPI |
 | Additional | JWT, OAuth 2.0, Firebase |
 | Other | Linux, Wayland, Shell scripting, dotfiles |
@@ -75,14 +75,6 @@ Car enthusiast website
 - Stack: HTML, CSS, JavaScript, Firebase
 
 ---
-
-<div align="center">
-
-## GitHub Stats
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ilya22865&show_icons=true&theme=tokyonight)](https://github.com/Ilya22865)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ilya22865&layout=compact&theme=tokyonight)](https://github.com/Ilya22865)
-
 </div>
 
 <div align="center">
@@ -162,12 +154,4 @@ Backend-платформа для автоматизации логистиче�
 - Стек: HTML, CSS, JavaScript, Firebase
 
 ---
-
-<div align="center">
-
-## Статистика GitHub
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Ilya22865&show_icons=true&theme=tokyonight)](https://github.com/Ilya22865)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ilya22865&layout=compact&theme=tokyonight)](https://github.com/Ilya22865)
-
 </div>
