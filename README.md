@@ -92,8 +92,8 @@ Car enthusiast website
 ### Начинающий .NET / Full-Stack разработчик
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ilya22865-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ilya22865)
-[![Email](https://img.shields.io/badge/Email-ваш-email@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ваш-email@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-@ваш_ник-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ваш_ник)
+[![Email](https://img.shields.io/badge/Email-hribanov555@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hribanov555@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-@ilshsq-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ilshsq)
 
 </div>
 
